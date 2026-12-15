@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华氏影院_华氏影院影讯与观影指南_华氏影院在线选座多少起</title>
+<meta name="description" content="华氏影院官方品牌站点，提供华氏影院影讯排期、华氏影院观影指南、会员权益、影院大厅介绍与常见问题解答，助您轻松了解华氏影院。">
+<meta name="keywords" content="华氏影院,华氏影院影讯,华氏影院观影指南,华氏影院会员">
+<link rel="canonical" href="https://www.huashi-cinema.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="华氏影院_华氏影院影讯与观影指南_华氏影院在线选座多少起">
+<meta property="og:description" content="华氏影院官方品牌站点，汇集影讯排期、观影指南与会员权益，一站了解华氏影院。">
+<meta property="og:site_name" content="华氏影院">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "华氏影院",
+  "url": "https://www.huashi-cinema.com/",
+  "description": "华氏影院是专注都市观影体验的连锁影院品牌，提供影讯排期、会员权益与观影指南服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "静安区光影路108号华氏影院中心店"
+  },
+  "telephone": "+86-21-6688-1080",
+  "openingHours": "Mo-Su 09:00-24:00",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&q=80",
+  "sameAs": ["https://www.huashi-cinema.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a8c;
+  --brand-2:#2f5fd0;
+  --brand-soft:#e6ecfb;
+  --ink:#15203a;
+  --italy:#5a6a8a;
+  --neutral:#f2f5fb;
+  --card:#ffffff;
+  --line:#dbe3f2;
+  --gold:#c98a2b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,58,140,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--neutral);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.02em;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  color:var(--ink);font-weight:600;font-size:.95rem;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand-2);border-bottom-color:var(--brand-2);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;width:44px;height:40px;font-size:1.25rem;cursor:pointer;
+}
+.ticket-btn{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.55rem 1.1rem;
+  font-weight:700;font-size:.9rem;transition:transform .2s,background .2s;
+}
+.ticket-btn:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(15,27,58,.92),rgba(27,58,140,.78)),
+             url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600&q=80") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;}
+.hero p.lead{color:#dbe4f8;font-size:1.06rem;max-width:34rem;margin:0 0 1.6rem;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.75rem 1.6rem;font-weight:700;
+  transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer;border:0;font-size:.95rem;
+}
+.btn-primary{background:var(--gold);color:#17213a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,138,43,.45);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-panel{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1.05rem;margin:0 0 .8rem;color:#fff;}
+.hero-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.hero-panel li{font-size:.92rem;color:#e6eeff;display:flex;gap:.5rem;}
+.hero-panel li::before{content:"▍";color:var(--gold);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.hero-stats div{font-size:.85rem;color:#cbd8f5;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  border-radius:999px;padding:.25rem .85rem;font-size:.8rem;font-weight:700;margin-bottom:.7rem;
+}
+h2.sec-title{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.35;}
+.sec-desc{color:var(--italy);margin:0;}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:12rem;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{border-color:var(--brand-2);}
+.search-msg{width:100%;font-size:.86rem;color:#b4452c;margin:.2rem 0 0;min-height:1.2em;}
+
+/* film grid */
+.grid-films{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.film-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(27,58,140,.16);border-color:#c3d2f2;}
+.film-card figure{margin:0;position:relative;overflow:hidden;}
+.film-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.film-card:hover img{transform:scale(1.05);}
+.film-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,32,58,.82);
+  color:#fff;font-size:.75rem;padding:.15rem .6rem;border-radius:6px;font-weight:700;
+}
+.film-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.film-body h3{margin:0;font-size:1.08rem;}
+.film-meta{font-size:.82rem;color:var(--italy);}
+.film-body p{margin:0;font-size:.92rem;color:#3d4a68;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink);cursor:pointer;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.icon-btn.liked{background:#fdecea;border-color:#e07364;color:#c33b27;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split h3{font-size:1.25rem;margin:0 0 .7rem;}
+.split p{color:#3d4a68;}
+.points{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem;}
+.points li{padding-left:1.4rem;position:relative;font-size:.95rem;color:#33405e;}
+.points li::before{content:"✓";position:absolute;left:0;color:var(--brand-2);font-weight:800;}
+
+/* stats strip */
+.stats-strip{
+  background:linear-gradient(120deg,var(--brand),#0f2350);color:#fff;
+  border-radius:var(--radius);padding:2rem;display:grid;gap:1.5rem;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));text-align:center;
+}
+.stats-strip strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--gold);}
+.stats-strip span{font-size:.9rem;color:#cdd9f6;}
+
+/* member */
+.member-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.member-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s;
+}
+.member-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.member-card h3{margin:0 0 .5rem;font-size:1.1rem;color:var(--brand);}
+.member-card p{margin:0;font-size:.92rem;color:#3d4a68;}
+.price{font-size:1.35rem;font-weight:800;color:var(--gold);margin:.4rem 0 .6rem;}
+
+/* guide / faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2);}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.94rem;color:#3d4a68;}
+
+/* news */
+.news-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#c3d2f2;transform:translateY(-4px);}
+.news-item time{font-size:.8rem;color:var(--gold);font-weight:700;}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem;}
+.news-item p{margin:0;font-size:.9rem;color:#3d4a68;}
+
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.comment-box label{font-size:.9rem;font-weight:700;display:block;margin-bottom:.4rem;}
+textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfcff;resize:vertical;
+}
+textarea:focus{border-color:var(--brand-2);outline:none;}
+.comment-list{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.9rem;}
+.comment-list li{background:#f8fafe;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;}
+.comment-list strong{color:var(--brand);}
+
+/* footer */
+.site-footer{background:#0f1c3a;color:#c6d2ee;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#c6d2ee;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#93a4c9;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,27,58,.6);display:none;
+  place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand);}
+.modal p,.modal li{font-size:.93rem;color:#3d4a68;}
+.modal-close{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.3rem;font-weight:700;cursor:pointer;margin-top:1rem;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4%;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .ticket-btn{display:none;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .hero-stats{gap:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="华氏影院首页">
+      <span class="logo-mark" aria-hidden="true">华</span>华氏影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#films">影讯排期</a></li>
+        <li><a href="#hall">影厅体验</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="ticket-btn" href="#films">查看影讯</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>华氏影院，把每一次观影都当作一场仪式</h1>
+        <p class="lead">华氏影院专注于城市观影空间的打磨，从声学结构到座椅间距，从排片节奏到服务细节，只为让银幕前的两小时更值得。了解华氏影院影讯排期、观影指南与会员权益，先从这一页开始。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">浏览华氏影院影讯</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>46</strong>家直营影厅群</div>
+          <div><strong>18</strong>万+ 年度观影人次</div>
+          <div><strong>4K</strong>激光放映普及率</div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="华氏影院本周亮点">
+        <h2>本周华氏影院亮点</h2>
+        <ul>
+          <li>热门影片黄金场次加密，晚高峰每 20 分钟一场</li>
+          <li>华氏影院会员日：每周三购票积分翻倍</li>
+          <li>杜比全景声影厅限时体验，静音候场区全面升级</li>
+          <li>观影指南新增儿童友好厅与无障碍通道说明</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌故事</span>
+        <h2 class="sec-title">华氏影院在做什么：一间影院的长期主义</h2>
+        <p class="sec-desc">华氏影院相信，影院不是简单的放映空间，而是城市夜晚秩序的一部分。我们在这条路上走了十多年，从银座街头的一间小厅，到如今覆盖多座城市的华氏影院影厅群。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从声学、座椅到动线，重新定义观影舒适度</h3>
+          <p>华氏影院在影厅设计阶段就引入独立声学顾问，墙面吸音系数、座椅排距、银幕与首排的视距比例，都以实际观影体验为校准依据。我们坚持把中间排的黄金区域尽量留给普通座位，而不是全部划为特殊区。华氏影院希望每个人都能在合理的价格里，坐到一个不错的视角。</p>
+          <p>与此同时，华氏影院在动线上做了大量细节工作：取票机靠近入口、卖品区与候场区分离、疏散通道全程标识。华氏影院的每一处改造，都来自老影迷的反馈记录。</p>
+          <ul class="points">
+            <li>华氏影院影厅平均排距较行业标准更宽，长时间观影腿部不压迫</li>
+            <li>放映机定期校准亮度与色温，避免画面偏色</li>
+            <li>映前广告时长严格控制在可接受范围内</li>
+            <li>散场后 15 分钟完成清场与通风，保证下一场体验</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1000&q=80" alt="华氏影院影厅内排列整齐的座椅与银幕，环境安静整洁" loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影讯排期</span>
+        <h2 class="sec-title">华氏影院影讯与在线选座参考</h2>
+        <p class="sec-desc">下面按类型整理了华氏影院当前的热门影片与观影建议。你可以使用筛选或搜索快速定位，华氏影院影讯每日更新，实际场次请以影厅当日公告为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影讯筛选与搜索">
+        <button class="chip active" data-type="all">全部</button>
+        <button class="chip" data-type="科幻">科幻</button>
+        <button class="chip" data-type="剧情">剧情</button>
+        <button class="chip" data-type="动画">动画</button>
+        <button class="chip" data-type="纪录">纪录</button>
+        <label class="search-box">
+          <span class="visually-hidden" style="position:absolute;left:-9999px;">搜索华氏影院影讯</span>
+          <input type="search" id="filmSearch" placeholder="搜索片名或类型，如“文明”" aria-label="搜索华氏影院影讯">
+        </label>
+        <p class="search-msg" id="searchMsg" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="grid-films" id="filmGrid">
+
+        <article class="film-card" data-type="科幻" data-title="星隧之上">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=800&q=80" alt="华氏影院科幻新片《星隧之上》的概念海报，深空中的光轨与飞船剪影" loading="lazy" width="800" height="500">
+            <span class="film-badge">华氏影院热映</span>
+          </figure>
+          <div class="film-body">
+            <h3>星隧之上</h3>
+            <p class="film-meta">科幻 · 128 分钟 · 4K 激光厅推荐</p>
+            <p>一支深空调研队意外发现可穿越的时空隧道。华氏影院建议选择杜比厅观看，低频音效表现更完整。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="126" type="button">♡ 126</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="剧情" data-title="长夜将明">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="华氏影院剧情片《长夜将明》剧照，夜晚的城市街道与灯光" loading="lazy" width="800" height="500">
+            <span class="film-badge">场次密集</span>
+          </figure>
+          <div class="film-body">
+            <h3>长夜将明</h3>
+            <p class="film-meta">剧情 · 112 分钟 · 华氏影院艺术厅</p>
+            <p>讲述小城夜班司机与一位陌生乘客的相遇。慢节奏叙事，适合华氏影院艺术厅静静观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="98" type="button">♡ 98</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="动画" data-title="浮云邮局">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=800&q=80" alt="华氏影院动画片《浮云邮局》画面，云朵上方的邮局与小人物" loading="lazy" width="800" height="500">
+            <span class="film-badge">亲子友好</span>
+          </figure>
+          <div class="film-body">
+            <h3>浮云邮局</h3>
+            <p class="film-meta">动画 · 96 分钟 · 儿童友好厅</p>
+            <p>云层之上的邮差负责投递遗落的信件。华氏影院儿童友好厅设有柔和照明与加宽过道。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="174" type="button">♡ 174</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="纪录" data-title="文明的火">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&q=80" alt="华氏影院纪录电影《文明的火》影厅放映现场，银幕光亮与观众剪影" loading="lazy" width="800" height="500">
+            <span class="film-badge">口碑之作</span>
+          </figure>
+          <div class="film-body">
+            <h3>文明的火</h3>
+            <p class="film-meta">纪录 · 104 分钟 · 每周四特排</p>
+            <p>记录三座城市十年间的变迁与手艺人坚持。华氏影院纪录专场每场结束后安排十分钟交流。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="63" type="button">♡ 63</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="科幻" data-title="零度回声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&q=80" alt="华氏影院科幻片《零度回声》剧照，极地冰原与通讯设备" loading="lazy" width="800" height="500">
+            <span class="film-badge">音效强片</span>
+          </figure>
+          <div class="film-body">
+            <h3>零度回声</h3>
+            <p class="film-meta">科幻 · 135 分钟 · 全景声厅</p>
+            <p>极地科考站的倒计时救援故事。华氏影院全景声厅中，风雪声场层次分明，建议提前入场。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="81" type="button">♡ 81</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="剧情" data-title="午后三点的潮汐">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?w=800&q=80" alt="华氏影院剧情片《午后三点的潮汐》剧照，海边与午后光线" loading="lazy" width="800" height="500">
+            <span class="film-badge">华氏影院推荐</span>
+          </figure>
+          <div class="film-body">
+            <h3>午后三点的潮汐</h3>
+            <p class="film-meta">剧情 · 118 分钟 · 标准厅</p>
+            <p>三代人在海滨小镇的一次重逢。画面色调温暖，适合与家人一起在华氏影院观影。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="57" type="button">♡ 57</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="hall">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影厅体验</span>
+        <h2 class="sec-title">华氏影院影厅类型与选座建议</h2>
+        <p class="sec-desc">不同影厅的声画条件和座位结构不同，选择适合的华氏影院影厅，往往比单纯挑片更重要。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=1000&q=80" alt="华氏影院全景声影厅内部，弧形银幕与环绕声扬声器布局" loading="lazy" width="1000" height="667">
+        </figure>
+        <div>
+          <h3>四种常设影厅，对应四种观影需求</h3>
+          <p><strong>激光标准厅：</strong>华氏影院的主力厅型，亮度稳定、排距舒适，适合绝大多数影片。选座建议优先 5 至 8 排的中间区域。</p>
+          <p><strong>全景声厅：</strong>配备顶部与环绕声场，动作片与科幻片的临场感更强。华氏影院建议听力敏感的观众优先选择靠后排位置。</p>
+          <p><strong>艺术厅：</strong>银幕比例更接近 1.85:1，座位数较少，适合剧情片与纪录电影；华氏影院艺术厅后排设有站立交流区。</p>
+          <p><strong>儿童友好厅：</strong>过道加宽、灯光柔和、音量经专门限幅，华氏影院为家庭观众提供更为宽松的观影环境。</p>
+          <ul class="points">
+            <li>首排已根据视角测试，仅保留部分座位</li>
+            <li>华氏影院全部影厅配备无障碍席与轮椅停放区</li>
+            <li>候场区提供自助饮水与充电插座</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats-strip" style="margin-top:2.2rem;">
+        <div><strong>2.35:1</strong><span>宽银幕厅比例</span></div>
+        <div><strong>64</strong><span>全景声声道数</span></div>
+        <div><strong>≤12min</strong><span>映前广告上限</span></div>
+        <div><strong>24h</strong><span>线上退改受理</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="member">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">会员权益</span>
+        <h2 class="sec-title">华氏影院会员体系，按观影频次选择</h2>
+        <p class="sec-desc">华氏影院会员不以堆砌折扣为核心，而是围绕「省时、省心、有座位」三个目标设计。以下为当前华氏影院会员方案。</p>
+      </div>
+      <div class="member-grid">
+        <div class="member-card">
+          <h3>轻享卡</h3>
+          <p class="price">¥ 39 / 年</p>
+          <p>适合每月看一到两场的观众。包含华氏影院购票积分累计、生日当月一张免费小食券，以及会员日优先选座资格。</p>
+        </div>
+        <div class="member-card">
+          <h3>观影卡</h3>
+          <p class="price">¥ 129 / 年</p>
+          <p>适合高频影迷。华氏影院观影卡含每月两张指定厅型兑换资格、在线选座服务费减免，以及艺术厅专场预约权限。</p>
+        </div>
+        <div class="member-card">
+          <h3>家庭卡</h3>
+          <p class="price">¥ 199 / 年</p>
+          <p>适合带娃家庭。华氏影院家庭卡覆盖儿童友好厅专属时段、儿童套餐折扣与一次生日派对场地预约权益。</p>
+        </div>
+        <div class="member-card">
+          <h3>影迷团卡</h3>
+          <p class="price">¥ 299 / 年</p>
+          <p>面向影迷社群。华氏影院影迷团卡支持最多五人共享权益、每月一次新片提前观影，以及年度影迷专场邀请函。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观影指南</span>
+        <h2 class="sec-title">华氏影院观影指南：到店之前先看这些</h2>
+        <p class="sec-desc">第一次来华氏影院？这份观影指南整理了到店时间、选座原则、退改规则与设备使用方式，帮助你顺利开场。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>到店与场次安排</h3>
+          <p>华氏影院影厅一般提前 20 分钟开放检票，热门场次建议提前 30 分钟抵达。取票机位于入口处，支持扫码与自助打印。华氏影院影讯可在本页筛选查看，场次时间以现场电子屏为准。</p>
+          <h3>选座原则</h3>
+          <p>标准厅建议选择银幕宽度约三分之二距离的座位；全景声厅可以略靠后，以获得更完整的环绕声场。华氏影院在线选座页面会标注视角提示，供参考而非强制。</p>
+          <h3>退改与迟到</h3>
+          <p>开场前 24 小时可在华氏影院会员中心免费退改一次；开场后 15 分钟内可联系现场工作人员协调换场。迟到观众请从侧门入场，华氏影院会调亮侧廊灯以保障安全。</p>
+          <h3>设备与无障碍</h3>
+          <p>华氏影院提供 3D 眼镜自助租借，部分影厅配语音辅助设备与无障碍通道。需要字幕辅助的观众可提前联系服务台，华氏影院会在指定座位区安排。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?w=1000&q=80" alt="华氏影院观影指南插画场景，观众在售票柜台前取票与咨询" loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 class="sec-title">关于华氏影院的常见问题解答</h2>
+        <p class="sec-desc">我们把观众最常问的问题集中在这里，点击即可展开。更多问题可拨打华氏影院服务电话 021-6688-1080 咨询。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            华氏影院在线选座多少起？需要额外付费吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>华氏影院标准厅在线选座无额外费用，部分全景声厅与艺术厅可能收取少量服务费，具体以选座页面标注为准。会员用户可享服务费减免。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            华氏影院影讯每天几点更新？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>华氏影院影讯通常在前一日 22 点后更新次日排期，周末与节假日场次会提前两天公布。若遇临时调整，现场电子屏会同步更新。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            华氏影院可以带外带食物进入影厅吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>华氏影院允许携带非气味性、非高温的有包装食品，但请避免坚果壳、带壳海鲜等易产生噪音与残渣的食物。杯装饮品请使用带盖容器。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            华氏影院会员积分如何计算和使用？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>华氏影院按票面实付金额累计积分，会员日积分翻倍。积分可在会员中心兑换饮品券、小食券或指定场次观影资格，兑换后不可撤回。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            华氏影院有哪些无障碍与亲子服务？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>华氏影院全部影厅设无障碍席与轮椅停放区，儿童友好厅提供加宽过道与柔光照明。亲子观众可借用儿童增高垫，凭押金或会员信息登记。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影院动态</span>
+        <h2 class="sec-title">华氏影院近期动态与观影社群</h2>
+        <p class="sec-desc">华氏影院定期发布影厅升级、专场安排与社群活动信息，以下是近期值得关注的几条。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>华氏影院三家门店完成激光放映改造</h3>
+          <p>本次改造覆盖标准厅与艺术厅，亮度稳定性提升明显，暗部细节表现更自然。华氏影院表示后续将按季度推进其余门店升级。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>华氏影院艺术厅纪录电影专场回归</h3>
+          <p>每周四晚固定排映一部纪录电影，映后设置十分钟自由交流。华氏影院会员可优先预约，余票同步开放给现场观众。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>华氏影院观影指南新增无障碍选座说明</h3>
+          <p>新版观影指南补充了轮椅席位预约、语音辅助设备借用流程，并细化了迟到观众入场引导方式，方便首次到店的观众。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>华氏影院影迷社群开放季度招募</h3>
+          <p>社群成员可参与新片试映观影与影厅体验反馈。华氏影院将根据反馈持续优化排距、音量与映前流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观众声音</span>
+        <h2 class="sec-title">说说你的华氏影院观影体验</h2>
+        <p class="sec-desc">你的每一条建议都会进入华氏影院的服务改进记录，欢迎写下真实感受。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput">写下你的观影感受</label>
+        <textarea id="commentInput" placeholder="例如：华氏影院全景声厅的音效层次很清晰，候场区座位也够用……"></textarea>
+        <div class="card-actions" style="margin-top:.8rem;">
+          <button class="icon-btn" id="submitComment" type="button">发布评论</button>
+          <button class="icon-btn" id="shareBtn" type="button">⤴ 分享本页</button>
+          <button class="icon-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>陈先生</strong>：在华氏影院艺术厅看了《文明的火》，映后交流很舒服，座椅排距不错。</li>
+          <li><strong>林女士</strong>：带孩子去华氏影院儿童友好厅，过道够宽，灯光也不刺眼，挺省心。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>华氏影院</h4>
+      <p style="font-size:.9rem;margin:0;">专注城市观影体验的连锁影院品牌，以声学、动线与服务细节为出发点，持续打磨每一间影厅。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#films">华氏影院影讯</a></li>
+        <li><a href="#hall">影厅体验</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>到店信息</h4>
+      <ul>
+        <li>华氏影院中心店：静安区光影路 108 号</li>
+        <li>服务电话：021-6688-1080</li>
+        <li>营业时间：09:00 — 24:00</li>
+        <li>无障碍通道与轮椅席全门店可用</li>
+      </ul>
+    </div>
+    <div>
+      <h4>观影提示</h4>
+      <ul>
+        <li>建议提前 20 分钟检票入场</li>
+        <li>热门场次优先使用在线选座</li>
+        <li>会员日：每周三积分翻倍</li>
+        <li>儿童友好厅时段以现场公告为准</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    © 2026 华氏影院 · 本页内容用于展示华氏影院影讯与观影指南 · 实际场次与权益以门店公告为准
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享华氏影院</h3>
+    <p id="modalBody">华氏影院影讯与观影指南页面已准备好，你可以将链接分享给同行观影的朋友。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .film-card');
+  var searchInput = document.getElementById('filmSearch');
+  var searchMsg = document.getElementById('searchMsg');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okType = currentType === 'all' || type === currentType;
+      var okKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okType && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      searchMsg.textContent = '没有找到匹配的华氏影院影讯，试试其他片名或切换类型。';
+    } else if(kw || currentType !== 'all'){
+      searchMsg.textContent = '共找到 ' + visible + ' 条华氏影院影讯。';
+    } else {
+      searchMsg.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+  var timer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞时数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的华氏影院片单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论发布 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  document.getElementById('submitComment').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先写下你的观影感受');
+      return;
+    }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '现场观众';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode('：' + val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('华氏影院页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2000);
+  }
+})();
+</script>
+</body>
+</html>
