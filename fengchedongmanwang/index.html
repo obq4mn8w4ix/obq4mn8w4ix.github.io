@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风车动漫网_在线动漫观看平台_新番追番与高清动漫资源</title>
+<meta name="description" content="风车动漫网是专注动漫在线观看与追番的平台，提供新番更新、经典番剧、国产动画、动漫资讯与番剧推荐，高清流畅、分类清晰，随时追番不落集。">
+<meta name="keywords" content="风车动漫网,在线动漫,追番,新番,动漫资源,国产动画,动漫资讯">
+<meta name="author" content="风车动漫网">
+<meta name="theme-color" content="#2f6dff">
+<link rel="canonical" href="https://www.fengchedm.example/">
+<style>
+:root{
+  --main:#2f6dff;
+  --main-dark:#1d4fd1;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#1b2138;
+  --ink-soft:#4a5273;
+  --line:#e3e8f5;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(28,52,110,.08);
+  --shadow-hover:0 16px 40px rgba(28,52,110,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;font-weight:700;}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(40px,6vw,80px) 0;}
+.section-head{max-width:880px;margin:0 auto clamp(24px,4vw,44px);text-align:center;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--main);
+  background:#e8efff;padding:.28em .9em;border-radius:999px;margin-bottom:.8em;font-weight:600;
+}
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.5rem;font-size:1.24rem;font-weight:800;color:var(--ink);letter-spacing:.02em;white-space:nowrap;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--main),#7aa4ff);color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(47,109,255,.35);
+}
+.logo:hover{color:var(--main-dark);}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eef2ff;color:var(--main-dark);}
+nav.main-nav a:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.6em 1.2em;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 16px rgba(47,109,255,.3);}
+.btn-primary:hover{background:var(--main-dark);color:#fff;transform:translateY(-1px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-soft);}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-dark);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;align-items:center;justify-content:center;cursor:pointer;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.menu-toggle span::before{top:-6px;}
+.menu-toggle span::after{top:6px;}
+/* hero */
+.hero{
+  background:radial-gradient(1100px 480px at 78% -10%,#dce7ff 0%,transparent 60%),
+             linear-gradient(160deg,#f2f6ff 0%,#fbf8ff 55%,#f6f8ff 100%);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,56px);
+  align-items:center;padding:clamp(36px,6vw,78px) 0;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--main);}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-soft);max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32em .95em;font-size:.86rem;color:var(--ink-soft);font-weight:600;
+  box-shadow:0 2px 8px rgba(28,52,110,.05);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--main-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual .badge{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink);
+}
+.hero-visual .badge i{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;
+  animation:pulse 1.8s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:clamp(14px,2vw,24px);}
+.anime-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.anime-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.anime-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9eefb;}
+.anime-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.anime-card:hover .thumb img{transform:scale(1.06);}
+.anime-card .tag{
+  position:absolute;top:10px;left:10px;background:rgba(27,33,56,.82);color:#fff;
+  font-size:.74rem;padding:.2em .7em;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.anime-card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.anime-card h3{font-size:1.02rem;margin-bottom:.35em;}
+.anime-card p{font-size:.88rem;color:var(--ink-soft);margin:0 0 1em;}
+.anime-card .meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem;
+}
+.like-btn{
+  background:#f3f6ff;border:1px solid var(--line);border-radius:999px;color:var(--ink-soft);
+  cursor:pointer;font-size:.8rem;padding:.3em .8em;font-weight:700;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2451a;}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;
+  margin-bottom:2rem;
+}
+.filter-bar input[type="search"]{
+  font-family:inherit;font-size:.94rem;padding:.62em 1.1em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;min-width:min(300px,80vw);color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--main);outline-offset:1px;}
+.filter-bar .chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42em 1em;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-bar .chip:hover{border-color:var(--main);color:var(--main-dark);}
+.filter-bar .chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.empty-tip{text-align:center;color:var(--ink-soft);padding:2rem 0;display:none;}
+/* article list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(16px,2.4vw,28px);}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);transition:.25s;
+}
+.news-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.news-card time{font-size:.8rem;color:var(--main);font-weight:700;letter-spacing:.04em;}
+.news-card h3{font-size:1.08rem;margin:.5em 0 .4em;}
+.news-card p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+/* feature panel */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,52px);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem .85rem 2.7rem;
+  position:relative;font-size:.92rem;color:var(--ink-soft);box-shadow:0 2px 8px rgba(28,52,110,.04);
+}
+.feature-list li::before{
+  content:"✓";position:absolute;left:.9rem;top:.78rem;width:1.25rem;height:1.25rem;
+  border-radius:50%;background:#e8efff;color:var(--main-dark);font-size:.76rem;
+  display:grid;place-items:center;font-weight:900;
+}
+.feature-list li strong{color:var(--ink);}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(14px,2vw,22px);counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);position:relative;transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:900;color:var(--main);opacity:.3;display:block;line-height:1;
+  margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 10px rgba(28,52,110,.05);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:1.05rem 3rem 1.05rem 1.3rem;cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;font-weight:700;color:var(--main);transition:.25s;
+}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;font-size:.92rem;color:var(--ink-soft);}
+.faq-a p{margin:0;padding:0 1.3rem 1.15rem;}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--main) 0%,#5b8bff 55%,#8f7bff 100%);
+  color:#fff;border-radius:24px;padding:clamp(28px,5vw,52px);text-align:center;
+  box-shadow:0 18px 44px rgba(47,109,255,.28);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.6vw,2rem);}
+.cta-band p{color:#e7eeff;max-width:40em;margin:0 auto 1.6rem;}
+.cta-band .btn-primary{background:#fff;color:var(--main-dark);box-shadow:0 8px 20px rgba(0,0,0,.16);}
+.cta-band .btn-primary:hover{background:#f2f6ff;color:var(--main-dark);}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff;}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+/* footer */
+footer.site-footer{background:#141a2e;color:#b9c2da;padding:clamp(36px,5vw,60px) 0 0;margin-top:clamp(40px,6vw,80px);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px);}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+footer p{font-size:.88rem;color:#98a3bf;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+footer ul a{color:#b9c2da;font-size:.9rem;}
+footer ul a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid #253055;margin-top:clamp(28px,4vw,44px);padding:1.2rem 0;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f8aa8;
+}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2138;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,40,.55);display:none;place-items:center;z-index:180;padding:1.2rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  position:relative;animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6em;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;top:.6rem;right:.75rem;background:none;border:0;font-size:1.4rem;line-height:1;
+  color:var(--ink-soft);cursor:pointer;padding:.25rem;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(47,109,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--main-dark);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:620px;margin:0 auto;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(28,52,110,.12);display:none;padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 4vw;}
+  nav.main-nav a{padding:.75rem .8rem;font-size:1rem;}
+  .menu-toggle{display:flex;margin-left:auto;}
+  .header-actions .btn-ghost{display:none;}
+  .nav-wrap{position:relative;flex-wrap:wrap;}
+}
+@media (max-width:560px){
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;}
+  .cta-band{border-radius:18px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="风车动漫网首页">
+      <span class="mark" aria-hidden="true">风</span>风车动漫网
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播番剧</a></li>
+        <li><a href="#library">番剧库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">追番指南</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#library">开始搜番</a>
+      <a class="btn btn-primary" href="#library">立即追番</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">在线动漫 · 追番平台</span>
+        <h1 id="heroTitle">风车动漫网，让每一次<em>追番</em>都准时抵达</h1>
+        <p class="lead">风车动漫网是一个面向动漫爱好者的在线观看与追番平台。新番按时更新、经典番剧分类归档、国产动画同步收录，配合清晰的番剧库与番剧推荐，让你用更少的寻找时间，换取更多的观看时间。</p>
+        <ul class="hero-tags">
+          <li>新番准点更新</li>
+          <li>高清流畅播放</li>
+          <li>番剧库分类齐全</li>
+          <li>追番收藏不错集</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看本季热播</a>
+          <a class="btn btn-ghost" href="#guide">了解追番方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,600+</strong><span>收录番剧数量</span></div>
+          <div><strong>每日</strong><span>新番更新节奏</span></div>
+          <div><strong>18 类</strong><span>题材分类标签</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="风车动漫网形象展示：一帧明亮的动漫风格插画画面" width="900" height="506" loading="eager">
+        </div>
+        <div class="badge"><i aria-hidden="true"></i>本季新番正在更新中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播番剧 -->
+  <section class="section" id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本季热播</span>
+        <h2 id="hotTitle">风车动漫网本季热播番剧精选</h2>
+        <p>围绕近期更新节奏与观众讨论热度，整理出一批适合入坑与续追的作品。点击卡片右下角的心形按钮，可以看到点赞数的即时变化。</p>
+      </div>
+      <div class="card-grid" id="hotGrid">
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《星轨列车》主视觉图" loading="lazy" width="640" height="360">
+            <span class="tag">科幻 · 冒险</span>
+          </div>
+          <div class="body">
+            <h3>星轨列车</h3>
+            <p>一列在星际之间往返的列车，载着不同星球的旅客与故事，用单元剧的方式讲述离别与重逢。</p>
+            <div class="meta">
+              <span>每周三更新</span>
+              <button class="like-btn" data-count="1286" aria-label="为星轨列车点赞">♡ <span class="num">1286</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《夏日回声》场景图" loading="lazy" width="640" height="360">
+            <span class="tag">青春 · 治愈</span>
+          </div>
+          <div class="body">
+            <h3>夏日回声</h3>
+            <p>海边小镇的夏天，一段被旧磁带记录下来的青春记忆，缓慢而温柔地展开。</p>
+            <div class="meta">
+              <span>每周五更新</span>
+              <button class="like-btn" data-count="964" aria-label="为夏日回声点赞">♡ <span class="num">964</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《剑与麦穗》战斗场景图" loading="lazy" width="640" height="360">
+            <span class="tag">奇幻 · 热血</span>
+          </div>
+          <div class="body">
+            <h3>剑与麦穗</h3>
+            <p>边境村庄的少年握起长剑，也守着一块麦田，在战争与家园之间做出自己的选择。</p>
+            <div class="meta">
+              <span>每周六更新</span>
+              <button class="like-btn" data-count="1532" aria-label="为剑与麦穗点赞">♡ <span class="num">1532</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1580477667995-2b94f01c9516?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《纸上咖啡馆》日常场景图" loading="lazy" width="640" height="360">
+            <span class="tag">日常 · 治愈</span>
+          </div>
+          <div class="body">
+            <h3>纸上咖啡馆</h3>
+            <p>一间只在雨天营业的小咖啡馆，店主用一杯饮品交换一位客人的故事。</p>
+            <div class="meta">
+              <span>每周日更新</span>
+              <button class="like-btn" data-count="721" aria-label="为纸上咖啡馆点赞">♡ <span class="num">721</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508614999368-9260051292e5?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《深蓝观测站》海洋场景图" loading="lazy" width="640" height="360">
+            <span class="tag">悬疑 · 科幻</span>
+          </div>
+          <div class="body">
+            <h3>深蓝观测站</h3>
+            <p>海底观测站收到一段无法解释的信号，四名研究员必须在封闭空间里找出答案。</p>
+            <div class="meta">
+              <span>每周一更新</span>
+              <button class="like-btn" data-count="1108" aria-label="为深蓝观测站点赞">♡ <span class="num">1108</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=640&q=70" alt="风车动漫网热播番剧《纸鸢与风》天空场景图" loading="lazy" width="640" height="360">
+            <span class="tag">成长 · 校园</span>
+          </div>
+          <div class="body">
+            <h3>纸鸢与风</h3>
+            <p>手工社团的五名学生决定用一整个学期，做出一只能飞过山顶的风筝。</p>
+            <div class="meta">
+              <span>每周四更新</span>
+              <button class="like-btn" data-count="618" aria-label="为纸鸢与风点赞">♡ <span class="num">618</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 番剧库筛选 -->
+  <section class="section" id="library" aria-labelledby="libraryTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">番剧库</span>
+        <h2 id="libraryTitle">按题材、年份与热度筛选你的下一部番</h2>
+        <p>风车动漫网的番剧库支持关键词搜索与题材筛选。输入作品名称或题材，列表会即时给出结果。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <input type="search" id="libSearch" placeholder="搜索番剧名称或题材，如：治愈、科幻" aria-label="搜索番剧名称或题材">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="科幻" type="button">科幻</button>
+        <button class="chip" data-cat="热血" type="button">热血</button>
+        <button class="chip" data-cat="治愈" type="button">治愈</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="国产" type="button">国产动画</button>
+      </div>
+      <div class="card-grid" id="libGrid">
+        <article class="anime-card" data-cat="科幻">
+          <div class="body">
+            <h3>星轨列车</h3>
+            <p>科幻 / 单元剧 · 2026 年新番，星际列车题材，共 12 话。</p>
+            <div class="meta"><span>热度 96</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="治愈">
+          <div class="body">
+            <h3>夏日回声</h3>
+            <p>治愈 / 青春 · 海边小镇群像，适合在周末一次看完的舒缓番剧。</p>
+            <div class="meta"><span>热度 91</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="热血">
+          <div class="body">
+            <h3>剑与麦穗</h3>
+            <p>热血 / 奇幻 · 边境少年的成长线，战斗作画与配乐被频繁讨论。</p>
+            <div class="meta"><span>热度 94</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="治愈">
+          <div class="body">
+            <h3>纸上咖啡馆</h3>
+            <p>治愈 / 日常 · 雨天才营业的咖啡馆，每集一位客人一段故事。</p>
+            <div class="meta"><span>热度 83</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="悬疑">
+          <div class="body">
+            <h3>深蓝观测站</h3>
+            <p>悬疑 / 科幻 · 封闭空间推理，节奏紧凑，适合喜欢解谜的观众。</p>
+            <div class="meta"><span>热度 89</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="国产">
+          <div class="body">
+            <h3>山河绘卷</h3>
+            <p>国产 / 奇幻 · 国产动画长片系列，以传统绘画风格呈现东方幻想世界。</p>
+            <div class="meta"><span>热度 87</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="国产">
+          <div class="body">
+            <h3>小城烟火</h3>
+            <p>国产 / 日常 · 南方小城的三户人家，用一年四季串起生活片段。</p>
+            <div class="meta"><span>热度 78</span><span>已收录</span></div>
+          </div>
+        </article>
+        <article class="anime-card" data-cat="科幻">
+          <div class="body">
+            <h3>第七码头</h3>
+            <p>科幻 / 悬疑 · 近未来港口城市，机械与人共存的秩序故事。</p>
+            <div class="meta"><span>热度 85</span><span>已收录</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的番剧，换个关键词或题材再试试。</p>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">平台特色</span>
+        <h2 id="featuresTitle">风车动漫网如何把追番这件事做得更省心</h2>
+        <p>追番的痛点往往不是没内容，而是找内容、记进度、等更新。风车动漫网围绕这三件事做减法：番剧库结构清楚，分类标签明确，追番收藏与更新提醒串联起整个观看流程。</p>
+        <p>无论是每周固定追两三部新番，还是想补完一整个经典系列，都能通过番剧库和标签体系快速定位。平台也持续整理动漫资讯与番剧推荐，帮助你判断哪些作品值得先看。</p>
+        <ul class="feature-list">
+          <li><strong>分类清晰：</strong>按题材、年份、更新状态多维归档，减少无效翻找。</li>
+          <li><strong>追番收藏：</strong>收藏后集中管理，更新状态一目了然。</li>
+          <li><strong>资讯同步：</strong>新番定档、续作消息与制作动态集中呈现。</li>
+          <li><strong>多端适配：</strong>手机、平板与桌面端按屏幕宽度自适应。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="风车动漫网观看体验示意：屏幕上的动画画面与播放界面" loading="lazy" width="800" height="533">
+      </div>
+    </div>
+  </section>
+
+  <!-- 追番指南 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">追番指南</span>
+        <h2 id="guideTitle">四步完成本季追番计划</h2>
+        <p>不需要复杂设置，按下面四步，就能在风车动漫网建立属于你的追番节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定追番范围</h3>
+          <p>先看本季热播与新番更新表，圈定 2 到 4 部感兴趣的作品，避免一次性开太多导致掉队。</p>
+        </div>
+        <div class="step">
+          <h3>用标签筛选题材</h3>
+          <p>在番剧库中用科幻、热血、治愈、悬疑等标签筛选，结合简介判断题材与自己的观看偏好是否接近。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并记录进度</h3>
+          <p>把选中的番剧加入收藏，按更新日排列，形成一周的观看节奏，避免错过更新集数。</p>
+        </div>
+        <div class="step">
+          <h3>结合资讯调整清单</h3>
+          <p>关注动漫资讯里的定档与续作消息，在季中适当增补或删减清单，让追番计划始终可执行。</p>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:2.2rem;">
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给同好</button>
+        <button class="btn btn-primary" id="submitBtn" type="button">投稿番剧推荐</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">动漫资讯</span>
+        <h2 id="newsTitle">近期动漫资讯与番剧动态</h2>
+        <p>新番定档、续作公开、制作阵容变化，以及值得留意的国产动画项目，都在这里汇总。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>多部冬季新番公布定档时间</h3>
+          <p>冬季档期陆续公布，涉及科幻、校园与日常等多个题材。风车动漫网将按更新节奏同步整理，方便提前安排追番顺序。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>《星轨列车》确认制作第二季</h3>
+          <p>单元剧结构的星际列车题材收获稳定讨论度，制作方公布第二季企划，暂未公开具体播出窗口。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h3>国产动画《山河绘卷》推出新篇章</h3>
+          <p>以传统绘画风格见长的系列作品更新新篇章预告，画面质感与配乐方向延续前作风格。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-14">2026-11-14</time>
+          <h3>治愈系作品在年末档期集中上线</h3>
+          <p>多部日常治愈题材集中在年末上线，短篇幅、单集完整的结构更适合时间碎片化的观众。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>经典番剧高清修复计划推进</h3>
+          <p>一批早期经典番剧进入画面修复流程，修复版本将以更清晰的画质重新归档进番剧库。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>悬疑题材新作引发解谜讨论</h3>
+          <p>《深蓝观测站》播出后，围绕封闭空间叙事的讨论持续升温，观众对结局走向给出多种推测。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 / 数据 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=70" alt="风车动漫网内容团队整理番剧资料的工作场景" loading="lazy" width="800" height="533">
+      </div>
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一个由动漫爱好者维护的追番平台</h2>
+        <p>风车动漫网的内容整理工作由一群长期追番的编辑完成。我们更在意信息是否准确、分类是否合理、更新的标注是否清楚，因为这些都是决定观看体验的基础细节。</p>
+        <p>番剧库中的每一部作品，都会标注题材、更新状态与简介，方便在短时间内判断是否适合自己。我们也持续收集用户的反馈建议，用来改进筛选方式与页面结构。</p>
+        <p>如果你也有想推荐的番剧，或者发现条目信息需要修正，欢迎通过页面底部的入口提交。合理的建议会被纳入下一轮整理。</p>
+        <a class="btn btn-primary" href="#library">前往番剧库</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于风车动漫网的常见疑问</h2>
+        <p>点击问题即可展开答案，涵盖更新节奏、番剧检索与收藏使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">风车动漫网的番剧多久更新一次？</button>
+          <div class="faq-a"><p>更新节奏跟随作品官方播出安排，一般在新番播出后完成整理并标注更新状态。番剧库中会显示每部作品的更新日，便于安排追番时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在番剧库中快速找到想看的题材？</button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入作品名称或题材关键词，也可以点击科幻、热血、治愈、悬疑、国产等标签进行筛选，两者可以配合使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏功能有什么实际作用？</button>
+          <div class="faq-a"><p>收藏用于集中管理你正在追的番剧，避免季中作品过多时遗漏更新。配合更新日标注，可以形成稳定的一周观看节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台内容以哪些类型为主？</button>
+          <div class="faq-a"><p>以新番与经典番剧为主，同时收录国产动画与部分长篇系列，题材覆盖科幻、奇幻、悬疑、治愈、热血与日常等方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现条目信息有误怎么办？</button>
+          <div class="faq-a"><p>可以通过投稿入口提交修正说明，注明作品名称与需要调整的信息。内容团队会在核对后更新条目，感谢你的帮助。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">下一部想看的番，就在风车动漫网</h2>
+        <p>整理好你的本季追番清单，收藏想看的作品，按更新节奏一集不落地看完。好的追番体验，从一次清楚的分类开始。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;">
+          <a class="btn btn-primary" href="#library">进入番剧库</a>
+          <a class="btn btn-ghost" href="#hot">浏览热播番剧</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>风车动漫网</h3>
+        <p>专注在线动漫观看与追番体验的平台，提供新番更新、经典番剧归档、国产动画收录与动漫资讯整理，帮助动漫爱好者更高效地找到想看的作品。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#hot">热播番剧</a></li>
+          <li><a href="#library">番剧库</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">追番指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>追番小提示</h3>
+        <p>本季新番更新集中在每周三至周日，建议把收藏的番剧按更新日排列，减少等待与遗漏。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 风车动漫网 · 在线动漫与追番平台</span>
+      <span>页面内容为品牌展示用途，图片来自第三方图库。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿番剧推荐</h3>
+    <p>欢迎推荐你正在追或想推荐的番剧。请简要说明作品名称、题材与推荐理由，内容团队会整理后纳入番剧库。</p>
+    <p style="font-size:.85rem;color:#7f8aa8;">示例：作品名称 / 题材 / 一句话推荐理由。提交后我们会在核对信息后处理。</p>
+    <a class="btn btn-primary" href="#library" id="modalGo" style="width:100%;">先去番剧库看看</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      btn.setAttribute('data-count', count);
+      if(numEl) numEl.textContent = count;
+      btn.setAttribute('aria-label', (liked ? '取消点赞，当前' : '点赞，当前') + count + '赞');
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 番剧库筛选 */
+  var libSearch = document.getElementById('libSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var libCards = Array.prototype.slice.call(document.querySelectorAll('#libGrid .anime-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function filterLibrary(){
+    var kw = (libSearch ? libSearch.value : '').trim().toLowerCase();
+    var visible = 0;
+    libCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      filterLibrary();
+    });
+  });
+  if(libSearch){
+    libSearch.addEventListener('input', filterLibrary);
+    libSearch.addEventListener('search', filterLibrary);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          var oa = other.querySelector('.faq-a');
+          if(oq) oq.setAttribute('aria-expanded','false');
+          if(oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给同好了');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('已生成分享提示，把本页链接发给同好即可');
+    });
+  }
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalGo = document.getElementById('modalGo');
+  function openModal(){
+    if(modalMask) modalMask.classList.add('show');
+  }
+  function closeModal(){
+    if(modalMask) modalMask.classList.remove('show');
+  }
+  if(submitBtn) submitBtn.addEventListener('click', openModal);
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalGo) modalGo.addEventListener('click', closeModal);
+  if(modalMask){
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){
+        backTop.classList.add('show');
+      }else{
+        backTop.classList.remove('show');
+      }
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.fengchedm.example/#website",
+      "name": "风车动漫网",
+      "alternateName": "风车动漫网在线动漫平台",
+      "url": "https://www.fengchedm.example/",
+      "description": "风车动漫网是专注动漫在线观看与追番的平台，提供新番更新、经典番剧、国产动画与动漫资讯。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.fengchedm.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.fengchedm.example/#brand",
+      "name": "风车动漫网",
+      "url": "https://www.fengchedm.example/",
+      "description": "风车动漫网是面向动漫爱好者的在线观看与追番平台，番剧库分类清晰，更新与收藏功能完善。",
+      "slogan": "让每一次追番都准时抵达"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.fengchedm.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "风车动漫网的番剧多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "更新节奏跟随作品官方播出安排，一般在新番播出后完成整理并标注更新状态，番剧库中会显示每部作品的更新日。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何在番剧库中快速找到想看的题材？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以使用搜索框输入作品名称或题材关键词，也可以点击科幻、热血、治愈、悬疑、国产等标签进行筛选。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "收藏功能有什么实际作用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "收藏用于集中管理正在追的番剧，避免季中作品过多时遗漏更新，配合更新日标注形成稳定的一周观看节奏。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
